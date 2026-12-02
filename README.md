@@ -14,17 +14,14 @@
 
     
 
-<img width="30%" height="30%" alt="solshot" src="https://github.com/user-attachments/assets/9e937578-816b-4596-80f0-3c8f86d5c9f9" />
+<img width="30%" height="30%" alt="sona" src="https://file.garden/ap4TcwQ-Vxf35U_x/Sona%20chibi" />
 
 ㅤㅤㅤ
-
-  $\texttt{\color{#db6023}can}$ $\texttt{\color{#e8f2bd}i}$ $\texttt{\color{#deb735}stop}$ $\texttt{\color{#cc6423}CHANGING}$ $\texttt{\color{#a31c0d}THIS OMG.}$        
-
 
  $\texttt{\color{#deb735} -14 n' under iwec/dni}$
 
 
-I am BUSY and have an irl life so semi-active, dm me on discord if you want me to get on or something
+I am BUSY and have a life irl so semi-active, dm me on discord if you want me to get on or something
 
   
 <details>
