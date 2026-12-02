@@ -40,7 +40,7 @@ evil text im lazy to hide
 </details>
  ㅤ
 
-[sign my ata NOW.](https://kickflip.atabook.org/) 
+[sign my ata NOW.](https://orcacall.atabook.org/) 
 
 WIP
 
