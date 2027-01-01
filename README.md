@@ -4,7 +4,7 @@
 
 </p>
        ‎ 
- <img width="70" alt="wow thats alot of you" src="https://komarev.com/ghpvc/?username=pixelbrickz&color=000000&label=NRG"> 
+ <img width="90" alt="wow thats alot of you" src="https://komarev.com/ghpvc/?username=pixelbrickz&color=000000&label=NRG"> 
   ‎ ‎  ‎ 
     <div align="center">
 
@@ -12,6 +12,9 @@
 
     
 
+ㅤㅤㅤ
+ㅤㅤㅤ
+ㅤㅤㅤ
     
 
 <img width="10%" height="10%" alt="sona" src="https://github.com/user-attachments/assets/3b8bfa21-eaf4-4d4b-b71e-fd26f0b1bd62" />
