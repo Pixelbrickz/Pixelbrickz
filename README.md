@@ -38,7 +38,7 @@ violent thoughts, mentally ill, etc etc iwc
 </details>
  ㅤ
 
-[ata](https://orcacall.atabook.org/) 
+[ata]() 
 
 </p>
 
